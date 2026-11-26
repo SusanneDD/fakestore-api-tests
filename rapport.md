@@ -78,7 +78,7 @@ GitHub Actions-workflowen finns i `.github/workflows/tests.yml`. Den startar vid
 
 Vid lokal körning förväntas FakeStoreAPI returnera statuskod `200`. Enligt uppgiftsbeskrivningen kan API:et neka automatiserade anrop från GitHub Actions med statuskod `403`. Eftersom testet kontrollerar att statuskoden är `200` blir arbetsflödet då rött. Det är det förväntade resultatet om loggen visar att orsaken är just statuskod `403`, och inte ett annat fel.
 
-**GitHub-repository för del 3:** [Fyll i den fungerande publika länken här.]
+**GitHub-repository för del 3:** https://github.com/SusanneDD/fakestore-api-tests
 
 ## Slutsats
 
